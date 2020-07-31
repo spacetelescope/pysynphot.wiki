@@ -13,6 +13,5 @@
 5. `git clean -xdf`
 6. `git tag -s "X.Y.Z" -m "Tagging version X.Y.Z"` (replace `X.Y.Z` with real version number)
 7. `git push <remote> X.Y.Z` (replace `<remote>` with remote name that points to this repo)
-8. `git push <remote> master`
-9. Edit release tag on GitHub to add change log and publish release.
-10. Check https://readthedocs.org/projects/pysynphot/builds/
+8. Edit release tag on GitHub to add change log and publish release.
+9. Check https://readthedocs.org/projects/pysynphot/builds/
