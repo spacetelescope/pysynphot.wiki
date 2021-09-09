@@ -2,6 +2,7 @@
 
 * GitHub
 * PyPI (automated in Actions)
+* conda-forge (bot picks up from PyPI, check [here](https://github.com/conda-forge/pysynphot-feedstock/pulls))
 * Astroconda (open PR on `astroconda/astroconda-contrib` to update recipe)
 
 ### How to release on GitHub
